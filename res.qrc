@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>configs/backend_1.json</file>
+        <file>configs/backend_3.json</file>
+        <file>configs/backend_5.json</file>
+        <file>configs/frontend_1.json</file>
+        <file>configs/frontend_3.json</file>
+        <file>configs/frontend_5.json</file>
+    </qresource>
+</RCC>

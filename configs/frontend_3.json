@@ -1,0 +1,23 @@
+[
+    {
+        "id": "box_1_1",
+        "x": 20,
+        "y": 20,
+        "color-hex": "#4ab471",
+        "dataSource": "data_1_1"
+    },
+    {
+        "id": "box_1_2",
+        "x": 50,
+        "y": 100,
+        "color-hex": "#ff0000",
+        "dataSource": "data_1_2"
+    },
+    {
+        "id": "box_1_3",
+        "x": 100,
+        "y": 200,
+        "color-hex": "#0000ff",
+        "dataSource": "data_1_3"
+    }
+]
